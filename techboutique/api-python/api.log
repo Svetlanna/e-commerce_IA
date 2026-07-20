@@ -1,0 +1,63 @@
+2026-07-19 19:18:44,400 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:18:44,478 -  * Debugger is active!
+2026-07-19 19:18:44,481 -  * Debugger PIN: 445-596-416
+2026-07-19 19:18:50,837 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:18:50,986 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-19 19:18:50,986 - [33mPress CTRL+C to quit[0m
+2026-07-19 19:18:51,011 -  * Restarting with stat
+2026-07-19 19:18:54,293 - GET /recommandations/999 - statut:404 - duree:0.000s
+2026-07-19 19:18:54,293 - 127.0.0.1 - - [19/Jul/2026 19:18:54] "[33mGET /recommandations/999 HTTP/1.1[0m" 404 -
+2026-07-19 19:18:57,806 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:18:57,946 -  * Debugger is active!
+2026-07-19 19:18:57,950 -  * Debugger PIN: 445-596-416
+2026-07-19 19:20:19,211 - GET /recommandations/999http://localhost:5000/recommandations/4 - statut:404 - duree:0.000s
+2026-07-19 19:20:19,211 - 127.0.0.1 - - [19/Jul/2026 19:20:19] "[33mGET /recommandations/999http://localhost:5000/recommandations/4 HTTP/1.1[0m" 404 -
+2026-07-19 19:20:25,966 - GET /recommandations/999http://localhost:5000/recommandations/5 - statut:404 - duree:0.000s
+2026-07-19 19:20:25,966 - 127.0.0.1 - - [19/Jul/2026 19:20:25] "[33mGET /recommandations/999http://localhost:5000/recommandations/5 HTTP/1.1[0m" 404 -
+2026-07-19 19:20:36,081 - GET /recommandations/999http://localhost:5000/recommandations - statut:404 - duree:0.003s
+2026-07-19 19:20:36,081 - 127.0.0.1 - - [19/Jul/2026 19:20:36] "[33mGET /recommandations/999http://localhost:5000/recommandations HTTP/1.1[0m" 404 -
+2026-07-19 19:29:14,617 -  * Detected change in 'C:\\python-projs\\portfolio\\boutique\\techboutique\\api-python\\src\\api\\app.py', reloading
+2026-07-19 19:29:14,629 -  * Detected change in 'C:\\python-projs\\portfolio\\boutique\\techboutique\\api-python\\src\\api\\app.py', reloading
+2026-07-19 19:29:15,699 -  * Restarting with stat
+2026-07-19 19:29:23,039 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:29:23,054 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:29:23,188 -  * Debugger is active!
+2026-07-19 19:29:23,190 -  * Debugger is active!
+2026-07-19 19:29:23,192 -  * Debugger PIN: 445-596-416
+2026-07-19 19:29:23,194 -  * Debugger PIN: 445-596-416
+2026-07-19 19:29:47,229 -  * Detected change in 'C:\\python-projs\\portfolio\\boutique\\techboutique\\api-python\\src\\api\\app.py', reloading
+2026-07-19 19:29:47,235 -  * Detected change in 'C:\\python-projs\\portfolio\\boutique\\techboutique\\api-python\\src\\api\\app.py', reloading
+2026-07-19 19:29:48,201 -  * Restarting with stat
+2026-07-19 19:29:55,212 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:29:55,214 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:29:55,347 -  * Debugger is active!
+2026-07-19 19:29:55,347 -  * Debugger is active!
+2026-07-19 19:29:55,352 -  * Debugger PIN: 445-596-416
+2026-07-19 19:29:55,358 -  * Debugger PIN: 445-596-416
+2026-07-19 19:30:20,303 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:30:20,480 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-19 19:30:20,480 - [33mPress CTRL+C to quit[0m
+2026-07-19 19:30:20,482 -  * Restarting with stat
+2026-07-19 19:30:23,902 - GET /recommandations/1 - statut:200 - duree:0.942s
+2026-07-19 19:30:23,902 - GET /recommandations/1 - statut:200 - duree:0.942s
+2026-07-19 19:30:23,902 - 127.0.0.1 - - [19/Jul/2026 19:30:23] "GET /recommandations/1 HTTP/1.1" 200 -
+2026-07-19 19:30:27,211 - GET /sante - statut:200 - duree:0.000s
+2026-07-19 19:30:27,211 - GET /sante - statut:200 - duree:0.000s
+2026-07-19 19:30:27,211 - 127.0.0.1 - - [19/Jul/2026 19:30:27] "GET /sante HTTP/1.1" 200 -
+2026-07-19 19:30:27,939 - TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.
+2026-07-19 19:30:28,078 -  * Debugger is active!
+2026-07-19 19:30:28,084 -  * Debugger PIN: 445-596-416
+2026-07-19 19:30:38,209 - GET /sante - statut:200 - duree:0.000s
+2026-07-19 19:30:38,209 - GET /sante - statut:200 - duree:0.000s
+2026-07-19 19:30:38,209 - 127.0.0.1 - - [19/Jul/2026 19:30:38] "GET /sante HTTP/1.1" 200 -
+2026-07-19 19:30:40,957 - GET /recommandations/1 - statut:200 - duree:0.204s
+2026-07-19 19:30:40,957 - GET /recommandations/1 - statut:200 - duree:0.204s
+2026-07-19 19:30:40,958 - 127.0.0.1 - - [19/Jul/2026 19:30:40] "GET /recommandations/1 HTTP/1.1" 200 -
+2026-07-19 19:30:41,056 - GET /favicon.ico - statut:404 - duree:0.000s
+2026-07-19 19:30:41,056 - GET /favicon.ico - statut:404 - duree:0.000s
+2026-07-19 19:30:41,056 - 127.0.0.1 - - [19/Jul/2026 19:30:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-19 19:30:53,848 - GET /recommandations/999 - statut:404 - duree:0.000s
+2026-07-19 19:30:53,850 - GET /recommandations/999 - statut:404 - duree:0.000s
+2026-07-19 19:30:53,852 - 127.0.0.1 - - [19/Jul/2026 19:30:53] "[33mGET /recommandations/999 HTTP/1.1[0m" 404 -

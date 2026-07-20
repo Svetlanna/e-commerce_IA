@@ -1,0 +1,8 @@
+id,date_commande,statut,montant_total,client_id
+4,2026-07-17T22:00:00.000Z,en_attente,0.00,1
+5,2026-07-17T22:00:00.000Z,en_attente,0.00,1
+6,2026-07-17T22:00:00.000Z,en_attente,0.00,1
+3,2026-07-09T22:00:00.000Z,expediee,0.00,1
+1,2026-06-30T22:00:00.000Z,validee,0.00,1
+7,2026-07-17T22:00:00.000Z,en_attente,0.00,2
+2,2026-07-04T22:00:00.000Z,en_attente,0.00,2
